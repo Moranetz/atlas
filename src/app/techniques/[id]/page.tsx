@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { TECHNIQUES, techniqueById } from "@/lib/techniques";
 import { clusterById, verdictLabel, folkloreLabel } from "@/lib/types";
 import { personasFor } from "@/lib/cross-links";
+import { FrameForkCTA } from "@/components/FrameForkCTA";
 
 export function generateStaticParams() {
   return TECHNIQUES.map((t) => ({ id: t.id }));
@@ -107,7 +108,9 @@ export default async function TechniquePage({
         />
       </div>
 
-      <div className="hairline mt-14 mb-8" />
+      <FrameForkCTA variant="technique" techniqueName={t.name} />
+
+      <div className="hairline mt-6 mb-8" />
 
       <NeighborNav currentId={t.id} />
     </article>

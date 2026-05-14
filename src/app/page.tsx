@@ -2,6 +2,7 @@ import Link from "next/link";
 import { CLUSTERS } from "@/lib/types";
 import { TECHNIQUES } from "@/lib/techniques";
 import { PERSONAS, TRACK_LABELS } from "@/lib/personas";
+import { FrameForkCTA } from "@/components/FrameForkCTA";
 
 export default function Home() {
   return (
@@ -27,6 +28,8 @@ export default function Home() {
           <span>·</span>
           <span>{TECHNIQUES.length} techniques · {CLUSTERS.length} clusters · {PERSONAS.length} personas</span>
         </div>
+
+        <FrameForkCTA variant="home" />
       </section>
 
       <div className="hairline mt-14 mb-10" />

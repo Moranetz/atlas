@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PERSONAS, personaById, TRACK_LABELS } from "@/lib/personas";
 import { techniqueById } from "@/lib/techniques";
+import { FrameForkCTA } from "@/components/FrameForkCTA";
 
 export function generateStaticParams() {
   return PERSONAS.map((p) => ({ id: p.id }));
@@ -97,6 +98,8 @@ export default async function PersonaPage({
           empty="No responsive techniques listed."
         />
       </div>
+
+      <FrameForkCTA variant="persona" personaRole={p.role} />
     </article>
   );
 }
