@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Atlas
 
-## Getting Started
+> A taxonomy of persuasion techniques. Thirty-five mechanisms by which deals close, with evidence verdicts, folklore risk, and per-persona contraindication.
 
-First, run the development server:
+Part of the [Closer Foundation](https://github.com/Moranetz) research program. Sister artifacts:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- [closer-sparring](https://github.com/Moranetz/closer-sparring) — drill harness against the 15-persona schema
+- [closer-curriculum](https://github.com/Moranetz/closer-curriculum) — pedagogy layer
+- [sales-instrument](https://github.com/Moranetz/sales-instrument) — assessment instrument
+- [Persuasion-Max](https://github.com/Moranetz/Persuasion-Max) — voice and house style
+- [closer-gym-ios](https://github.com/Moranetz/closer-gym-ios) — Frame & Fork, the iOS sparring app
+
+## What's inside
+
+```
+35 techniques  ·  8 clusters  ·  15 personas
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Clusters** (A–H, ordered by mechanism family, not by who wrote them down first):
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **A. Compliance-gaining** — sequenced-request engines (FITD, DITF, lowball, TNA, D-T-R)
+- **B. Cialdini's six** — reciprocity, scarcity, authority, social proof, liking, commitment
+- **C. Framing** — loss / gain / regulatory-fit / construal
+- **D. Structural close** — assumptive / alt-choice / takeaway / sharp-angle / etc.
+- **E. Question form** — calibrated questions, labeling, mirroring, accusation audit, SPIN
+- **F. Negotiation anchor** — extreme / precise / range / bracketing
+- **G. Post-objection** — feel-felt-found / isolate / reverse
+- **H. Closing environment** — silence / MAP / multi-threading
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Each technique carries:
 
-## Learn More
+- **Mechanism** — what the technique does, mechanistically
+- **Canonical source** — who named it, in which book or paper
+- **Atlas verdict** — `well-studied` / `partially-studied` / `untested-in-database` / `replication-failed`
+- **Folklore risk** — how far the technique's commercial reputation outruns its empirical base
+- **Primary failure mode** — what breaks first when the technique is deployed wrong
+- **Contraindication** — when not to use it
 
-To learn more about Next.js, take a look at the following resources:
+Cross-linked to the 15-persona schema: every technique surfaces the buyer-types for whom it lands and the buyer-types for whom it backfires.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Next.js 16.2 (App Router, awaited dynamic params)
+- React 19
+- TypeScript
+- Tailwind v4
+- Static-generated; deploys to Vercel as a zero-server site
 
-## Deploy on Vercel
+## Run locally
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm install
+npm run dev    # http://localhost:3000
+npm run build  # static build; 68 pages
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Contributing
+
+Atlas is a working reference, not a finished textbook. Pull requests welcome. The bar for a citation is a primary-source line — Voss, Klaff, Rackham, Cialdini, Higgins, Trope & Liberman, Tversky & Kahneman, Galinsky, Mason, Ames — not a self-cite or a "according to my LinkedIn post."
+
+## License
+
+MIT — see `LICENSE`.
