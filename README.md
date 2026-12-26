@@ -1,63 +1,28 @@
 # Atlas
 
-> A taxonomy of persuasion techniques. Thirty-five mechanisms by which deals close, with evidence verdicts, folklore risk, and per-persona contraindication.
+A small website that lists 39 persuasion and closing techniques, with who named each one, how it's supposed to work, and what research I found on it.
 
-Part of the [Closer Foundation](https://github.com/Moranetz) research program. Sister artifacts:
+Most sales advice comes with no source. Here, each technique has a page that says how well it has been studied, how far its reputation runs ahead of that, how it usually goes wrong, and when to leave it alone. It covers foot-in-the-door, reciprocity, anchoring, labeling, the Ben Franklin close and 34 more.
 
-- [closer-sparring](https://github.com/Moranetz/closer-sparring) — drill harness against the 15-persona schema
-- [closer-curriculum](https://github.com/Moranetz/closer-curriculum) — pedagogy layer
-- [sales-instrument](https://github.com/Moranetz/sales-instrument) — assessment instrument
-- [Persuasion-Max](https://github.com/Moranetz/Persuasion-Max) — voice and house style
-- Frame & Fork, the iOS sparring app (private)
+| Evidence label | Techniques |
+| --- | ---: |
+| Well studied | 9 |
+| Partially studied | 18 |
+| No test found yet | 12 |
 
-## What's inside
+"No test found yet" is weaker than it sounds. My search missed studies it should have found, and [closing-evidence-atlas](https://github.com/Moranetz/closing-evidence-atlas) explains how.
 
-```
-35 techniques  ·  8 clusters  ·  15 personas
-```
+Every technique is also matched to 14 kinds of buyer, from a skeptical CFO to someone on a car lot. Those matches are my judgment. Nobody has tested them.
 
-**Clusters** (A–H, ordered by mechanism family, not by who wrote them down first):
-
-- **A. Compliance-gaining** — sequenced-request engines (FITD, DITF, lowball, TNA, D-T-R)
-- **B. Cialdini's six** — reciprocity, scarcity, authority, social proof, liking, commitment
-- **C. Framing** — loss / gain / regulatory-fit / construal
-- **D. Structural close** — assumptive / alt-choice / takeaway / sharp-angle / etc.
-- **E. Question form** — calibrated questions, labeling, mirroring, accusation audit, SPIN
-- **F. Negotiation anchor** — extreme / precise / range / bracketing
-- **G. Post-objection** — feel-felt-found / isolate / reverse
-- **H. Closing environment** — silence / MAP / multi-threading
-
-Each technique carries:
-
-- **Mechanism** — what the technique does, mechanistically
-- **Canonical source** — who named it, in which book or paper
-- **Atlas verdict** — `well-studied` / `partially-studied` / `untested-in-database` / `replication-failed`
-- **Folklore risk** — how far the technique's commercial reputation outruns its empirical base
-- **Primary failure mode** — what breaks first when the technique is deployed wrong
-- **Contraindication** — when not to use it
-
-Cross-linked to the 15-persona schema: every technique surfaces the buyer-types for whom it lands and the buyer-types for whom it backfires.
-
-## Stack
-
-- Next.js 16.2 (App Router, awaited dynamic params)
-- React 19
-- TypeScript
-- Tailwind v4
-- Static-generated; deploys to Vercel as a zero-server site
-
-## Run locally
+## Run it
 
 ```bash
 npm install
-npm run dev    # http://localhost:3000
-npm run build  # static build; 68 pages
+npm run dev
 ```
 
-## Contributing
+Then open http://localhost:3000. The techniques are in [src/lib/techniques.ts](src/lib/techniques.ts) and the buyers are in [src/lib/personas.ts](src/lib/personas.ts).
 
-Atlas is a working reference, not a finished textbook. Pull requests welcome. The bar for a citation is a primary-source line — Voss, Klaff, Rackham, Cialdini, Higgins, Trope & Liberman, Tversky & Kahneman, Galinsky, Mason, Ames — not a self-cite or a "according to my LinkedIn post."
+If an entry is wrong, open an issue with the paper.
 
-## License
-
-MIT — see `LICENSE`.
+MIT license.

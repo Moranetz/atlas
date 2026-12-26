@@ -4,7 +4,7 @@ import { TECHNIQUES } from "@/lib/techniques";
 
 export const metadata = {
   title: "Techniques — Atlas",
-  description: "All 35 Atlas-taxonomy techniques across eight clusters.",
+  description: "Every technique, grouped into eight clusters.",
 };
 
 export default function TechniquesIndex() {
@@ -13,7 +13,7 @@ export default function TechniquesIndex() {
       <Link href="/" className="eyebrow muted hover:text-brand-green inline-block mb-6">← Atlas</Link>
       <h1 className="display mb-3">Techniques</h1>
       <p className="body max-w-2xl mb-10">
-        Thirty-five mechanisms, grouped by cluster. Each carries its canonical
+        {TECHNIQUES.length} techniques, grouped by cluster. Each carries its canonical
         source, Atlas evidence verdict, folklore risk, primary failure mode, and
         contraindication.
       </p>

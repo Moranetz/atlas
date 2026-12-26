@@ -24,7 +24,7 @@ export interface Cluster {
 export type AtlasVerdict =
   | "well-studied"          // Replication-tested, durable effect
   | "partially-studied"     // Some evidence, contested or context-dependent
-  | "untested-in-database"  // Folklore-asserted, not directly tested
+  | "untested-in-database"  // No direct test found; the search had gaps
   | "replication-failed";   // Original effect did not replicate
 
 export type FolkloreRisk =
@@ -93,7 +93,7 @@ export function clusterById(id: ClusterId): Cluster {
 }
 
 export function verdictLabel(v: AtlasVerdict): string {
-  return { "well-studied": "Well studied", "partially-studied": "Partially studied", "untested-in-database": "Untested in database", "replication-failed": "Replication failed" }[v];
+  return { "well-studied": "Well studied", "partially-studied": "Partially studied", "untested-in-database": "No test found yet", "replication-failed": "Replication failed" }[v];
 }
 
 export function folkloreLabel(r: FolkloreRisk): string {

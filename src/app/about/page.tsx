@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "About — Atlas",
+  title: "About Atlas",
   description: "Why Atlas exists and how it's built.",
 };
 
@@ -30,14 +30,11 @@ export default function About() {
         <p>
           Each entry carries an <span className="text-brand-green font-semibold">Atlas verdict</span>{" "}
           on the underlying evidence (well-studied / partially-studied /
-          untested-in-database / replication-failed) and a{" "}
+          untested in database) and a{" "}
           <span className="text-warning font-semibold">folklore-risk</span>{" "}
           rating reflecting how much the technique&apos;s commercial
-          reputation outruns its empirical base. The verdicts are
-          deliberately conservative; if a technique is in the
-          structural-close folklore canon but lacks lab-grade replication, it
-          is marked untested even where the operator-tradition treats it as
-          received wisdom.
+          reputation outruns its empirical base. &ldquo;Untested in database&rdquo; means my search found no direct test. The search
+          missed studies it should have found, so read it as &ldquo;none found yet&rdquo;.
         </p>
         <p>
           Atlas is part of the{" "}
@@ -45,16 +42,14 @@ export default function About() {
           research program. Sister artifacts:
         </p>
         <ul className="space-y-1.5 pl-4 list-disc list-outside marker:text-text-faint">
-          <li><a href="https://github.com/Moranetz/closer-sparring" className="hover:text-brand-green">closer-sparring</a> — drill harness against the 15-persona schema</li>
-          <li><a href="https://github.com/Moranetz/closer-curriculum" className="hover:text-brand-green">closer-curriculum</a> — pedagogy layer</li>
-          <li><a href="https://github.com/Moranetz/sales-instrument" className="hover:text-brand-green">sales-instrument</a> — the assessment instrument</li>
-          <li><a href="https://github.com/Moranetz/Persuasion-Max" className="hover:text-brand-green">Persuasion-Max</a> — voice and house style</li>
-          <li><a href="https://github.com/Moranetz/closer-gym-ios" className="hover:text-brand-green">Frame &amp; Fork</a> — the sparring app built on these rails</li>
+          <li><a href="https://github.com/Moranetz/closer-sparring" className="hover:text-brand-green">closer-sparring</a>: practice against AI buyers</li>
+          <li><a href="https://github.com/Moranetz/closer-curriculum" className="hover:text-brand-green">closer-curriculum</a>: lessons</li>
+          <li><a href="https://github.com/Moranetz/sales-instrument" className="hover:text-brand-green">sales-instrument</a>: a planned outreach test</li>
+          <li><a href="https://github.com/Moranetz/Persuasion-Max" className="hover:text-brand-green">Persuasion-Max</a>: the persuasion engine</li>
         </ul>
         <p>
-          All taxonomy entries are MIT-licensed and human-authored. Pull
-          requests welcome; the standard for a citation is a primary-source
-          line, not a self-cite.
+          The code and entries are MIT licensed. If an entry is wrong, open an issue with the
+          paper.
         </p>
       </section>
     </article>

@@ -1,7 +1,6 @@
 import type { Technique } from "./types";
 
-// 35 Atlas techniques — verbatim port from
-// Moranetz/closer-gym-ios FrameFork/Data/Techniques.swift.
+// The Atlas techniques.
 //
 // Cluster letters A–H follow the Atlas working manuscript ordering:
 //   A. Compliance-gaining          (FITD / DITF / lowball / TNA / D-T-R)

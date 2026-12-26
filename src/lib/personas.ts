@@ -1,7 +1,6 @@
 import type { Persona } from "./types";
 
-// 15 buyer personas across 5 tracks. Verbatim port from
-// Moranetz/closer-gym-ios FrameFork/Data/Personas.swift.
+// The Atlas buyer personas.
 //
 //   T1  Enterprise        (CFO / VP Eng / IT Security architect)
 //   T2  Founder-led       (peer founder / design partner)

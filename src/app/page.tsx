@@ -2,7 +2,6 @@ import Link from "next/link";
 import { CLUSTERS } from "@/lib/types";
 import { TECHNIQUES } from "@/lib/techniques";
 import { PERSONAS, TRACK_LABELS } from "@/lib/personas";
-import { FrameForkCTA } from "@/components/FrameForkCTA";
 
 export default function Home() {
   return (
@@ -16,11 +15,9 @@ export default function Home() {
           A taxonomy of persuasion <span style={{ color: "var(--brand-green)" }}>techniques.</span>
         </h1>
         <p className="body max-w-2xl">
-          Thirty-five mechanisms by which deals close, each anchored to its canonical
-          source and to its Atlas verdict on the underlying evidence. Cross-linked to
-          fifteen buyer personas — every technique carries the buyer-types for whom it
-          lands and the buyer-types for whom it backfires. No motivational copy. No
-          cherry-picked anecdotes. The structure does the work.
+          {TECHNIQUES.length} persuasion and closing techniques: who named each one, how it is supposed to
+          work, and what research I found on it. Each is matched to {PERSONAS.length} kinds of buyer it might
+          suit or annoy. Those matches are my judgment, not test results.
         </p>
 
         <div className="mt-8 flex items-center gap-3 text-xs muted">
@@ -28,8 +25,6 @@ export default function Home() {
           <span>·</span>
           <span>{TECHNIQUES.length} techniques · {CLUSTERS.length} clusters · {PERSONAS.length} personas</span>
         </div>
-
-        <FrameForkCTA variant="home" />
       </section>
 
       <div className="hairline mt-14 mb-10" />

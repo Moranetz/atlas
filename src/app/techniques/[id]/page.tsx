@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import { TECHNIQUES, techniqueById } from "@/lib/techniques";
 import { clusterById, verdictLabel, folkloreLabel } from "@/lib/types";
 import { personasFor } from "@/lib/cross-links";
-import { FrameForkCTA } from "@/components/FrameForkCTA";
 
 export function generateStaticParams() {
   return TECHNIQUES.map((t) => ({ id: t.id }));
@@ -88,9 +87,8 @@ export default async function TechniquePage({
 
       <h2 className="h1 mb-2" style={{ color: "var(--brand-green)" }}>Persona response</h2>
       <p className="muted text-sm mb-6">
-        How the fifteen Atlas personas tend to receive this technique. Drawn from the
-        per-persona contraindicated / responsive lists in the Closer Foundation persona
-        schema.
+        How I would expect each kind of buyer to take this technique. This is judgment, not
+        test data.
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -107,8 +105,6 @@ export default async function TechniquePage({
           empty="No personas mark this technique as a responsive lever."
         />
       </div>
-
-      <FrameForkCTA variant="technique" techniqueName={t.name} />
 
       <div className="hairline mt-6 mb-8" />
 

@@ -3,9 +3,9 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Atlas — a taxonomy of persuasion techniques",
+  title: "Atlas: persuasion techniques and the evidence for them",
   description:
-    "35 mechanisms by which deals close, with evidence verdicts, folklore risk, and per-persona contraindication. Part of the Closer Foundation.",
+    "Persuasion and closing techniques: who named them, how they are supposed to work, and what research exists.",
 };
 
 export default function RootLayout({
