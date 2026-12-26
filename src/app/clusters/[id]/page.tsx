@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CLUSTERS, clusterById, verdictLabel } from "@/lib/types";
+import { CLUSTERS, verdictLabel } from "@/lib/types";
 import { techniquesByCluster } from "@/lib/techniques";
 
 export function generateStaticParams() {

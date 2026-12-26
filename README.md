@@ -8,7 +8,7 @@ Part of the [Closer Foundation](https://github.com/Moranetz) research program. S
 - [closer-curriculum](https://github.com/Moranetz/closer-curriculum) — pedagogy layer
 - [sales-instrument](https://github.com/Moranetz/sales-instrument) — assessment instrument
 - [Persuasion-Max](https://github.com/Moranetz/Persuasion-Max) — voice and house style
-- [closer-gym-ios](https://github.com/Moranetz/closer-gym-ios) — Frame & Fork, the iOS sparring app
+- Frame & Fork, the iOS sparring app (private)
 
 ## What's inside
 
