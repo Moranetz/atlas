@@ -1,8 +1,12 @@
 # Atlas
 
-A small website that lists 39 persuasion and closing techniques, with who named each one, how it's supposed to work, and what research I found on it.
+The sales techniques with the best names aren't always the ones with the best evidence.
 
-Most sales advice comes with no source. Here, each technique has a page that says how well it has been studied, how far its reputation runs ahead of that, how it usually goes wrong, and when to leave it alone. It covers foot-in-the-door, reciprocity, anchoring, labeling, the Ben Franklin close and 34 more.
+The Ben Franklin close has a founding father in it. The seller helps you list pros and cons, having already thought of the pros. It appears in sales training, and I found no test of whether it works. Foot-in-the-door sounds worse and has been studied for decades.
+
+This site gives 39 techniques a page each: who named it, how it's meant to work, what research I found, how it goes wrong and when to leave it alone. Nine are well studied, 18 partly, and for 12 I found nothing. A separate rating says how far a technique's reputation runs ahead of its evidence.
+
+That "nothing" needs care. When I checked my search against studies I knew existed, it had missed many of them. So an empty page may say more about how I looked than about the technique. The advice on which buyer each one suits is my judgment, and nobody has tested it.
 
 | Evidence label | Techniques |
 | --- | ---: |
@@ -10,9 +14,9 @@ Most sales advice comes with no source. Here, each technique has a page that say
 | Partially studied | 18 |
 | No test found yet | 12 |
 
-"No test found yet" is weaker than it sounds. My search missed studies it should have found, and [closing-evidence-atlas](https://github.com/Moranetz/closing-evidence-atlas) explains how.
+[closing-evidence-atlas](https://github.com/Moranetz/closing-evidence-atlas) explains what my search missed and why.
 
-Every technique is also matched to 14 kinds of buyer, from a skeptical CFO to someone on a car lot. Those matches are my judgment. Nobody has tested them.
+Every technique is also matched to 14 kinds of buyer, from a skeptical CFO to someone on a car lot.
 
 ## Run it
 
