@@ -36,7 +36,7 @@ export default function TechniquesIndex() {
                       {t.atlasVerdict === "well-studied" ? "well-studied"
                         : t.atlasVerdict === "partially-studied" ? "partial"
                         : t.atlasVerdict === "replication-failed" ? "fails replication"
-                        : "untested"}
+                        : "no direct test"}
                     </span>
                   </Link>
                 </li>

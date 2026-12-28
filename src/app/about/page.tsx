@@ -30,10 +30,10 @@ export default function About() {
         <p>
           Each entry carries an <span className="text-brand-green font-semibold">Atlas verdict</span>{" "}
           on the underlying evidence (well-studied / partially-studied /
-          untested in database) and a{" "}
+          no direct sales test found) and a{" "}
           <span className="text-warning font-semibold">folklore-risk</span>{" "}
           rating reflecting how much the technique&apos;s commercial
-          reputation outruns its empirical base. &ldquo;Untested in database&rdquo; means my search found no direct test. The search
+          reputation outruns its empirical base. &ldquo;No direct sales test found&rdquo; means my search found no test of whether it helps sell. The search
           missed studies it should have found, so read it as &ldquo;none found yet&rdquo;.
         </p>
         <p>

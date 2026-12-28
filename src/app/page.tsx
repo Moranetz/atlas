@@ -86,7 +86,7 @@ export default function Home() {
                     ? "partial"
                     : t.atlasVerdict === "replication-failed"
                     ? "fails replication"
-                    : "untested"}
+                    : "no direct test"}
                 </span>
               </Link>
             );
