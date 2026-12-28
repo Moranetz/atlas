@@ -98,7 +98,7 @@ export default function Home() {
 
       {/* Persona tracks */}
       <section>
-        <p className="eyebrow mb-5">Fifteen personas, five tracks</p>
+        <p className="eyebrow mb-5">Fourteen personas, five tracks</p>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
           {(["T1", "T2", "T3", "T4", "T5"] as const).map((t) => {
             const inTrack = PERSONAS.filter((p) => p.track === t);

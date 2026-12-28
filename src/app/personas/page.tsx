@@ -3,7 +3,7 @@ import { PERSONAS, TRACK_LABELS } from "@/lib/personas";
 
 export const metadata = {
   title: "Personas — Atlas",
-  description: "Fifteen buyer personas across five tracks, each carrying its contraindicated and responsive Atlas techniques.",
+  description: "Fourteen buyer personas across five tracks, each carrying its contraindicated and responsive Atlas techniques.",
 };
 
 export default function PersonasIndex() {
@@ -12,7 +12,7 @@ export default function PersonasIndex() {
       <Link href="/" className="eyebrow muted hover:text-brand-green inline-block mb-6">← Atlas</Link>
       <h1 className="display mb-3">Personas</h1>
       <p className="body max-w-2xl mb-10">
-        Fifteen buyer types across five tracks. Each persona is a decomposed
+        Fourteen buyer types across five tracks. Each persona is a decomposed
         buyer model: stated criteria, hidden criteria, persuasion-knowledge level,
         contraindicated and responsive Atlas techniques, narrative arc, hidden
         curve ball.
